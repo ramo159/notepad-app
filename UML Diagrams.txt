@@ -1,0 +1,56 @@
+____________________________________
+         InvalidFontSizeException 
+____________________________________
+ - message: String (inherited)    
+____________________________________
+ + InvalidFontSizeException(String)
+____________________________________
+inherits from Exception
+
+
+_____________________________________________________________________
+                  TextDocument                      
+_____________________________________________________________________
+ - fileName: String                                 
+ - content: String                                  
+ - fontSize: int                                    
+ - createdTimestamp: long (final)                   
+_____________________________________________________________________
+ + TextDocument(fileName: String, content: String, fontSize: int) 
+ + getFileName(): String                            
+ + setFileName(fileName: String): void              
+ + getContent(): String                             
+ + setContent(content: String): void                
+ + getFontSize(): int                               
+ + setFontSize(fontSize: int): void throws InvalidFontSizeException 
+ + getCreatedTimestamp(): long                      
+ + toString(): String                               
+_____________________________________________________________________
+
+
+________________________________________________________________
+                          Notepad                           
+________________________________________________________________
+ - textArea: JTextArea                                       
+ - currentFile: File                                         
+ - document: TextDocument                                   
+ + APPLICATION_NAME: String (static final)                  
+________________________________________________________________
+ + main(args: String[]): void                                
+ + Notepad()                                                 
+ + actionPerformed(e: ActionEvent): void                     
+ - createMenuBar(): JMenuBar                                 
+ - newFile(): void                                           
+ - openFile(): void                                          
+ - saveFile(): void                                          
+ - saveFileAs(): void                                        
+ - changeBackgroundColor(): void                            
+ - changeFontColor(): void                                 
+ - changeFontSize(): void                                   
+ - showWordCount(): void                                    
+ - showFileDetails(): void                                  
+_______________________________________________________________
+inherits from JFrame, implements ActionListener
+composition: has a TextDocument
+
+
